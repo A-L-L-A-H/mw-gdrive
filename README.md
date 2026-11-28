@@ -2,6 +2,24 @@
 
 A standalone Go module that provides Google Drive API client with OAuth2 support for the MoonWitness fleet.
 
+## What it does
+
+Provides the shared Google Drive adapter used by `mw-echo` and `mw-lab`. It is a library, not a long-running service, so it has no port or HTTP health endpoint.
+
+## Quick start
+
+```bash
+go build ./...
+go test -count=1 ./...
+```
+
+## Verify
+
+```bash
+go build ./...
+go test -count=1 ./...
+```
+
 ## Features
 
 - **OAuth2** — Refresh token flow for long-lived access (no user interaction after initial consent)
@@ -107,7 +125,11 @@ go build ./...
 go test -count=1 ./...
 ```
 
-Note: Integration tests require real Google credentials via environment variables:
+## Notes
+
+Integration tests require real Google credentials via environment variables:
 - `MW_GDRIVE_CLIENT_ID`
 - `MW_GDRIVE_CLIENT_SECRET`
 - `MW_GDRIVE_REFRESH_TOKEN`
+
+Normal build and unit verification remain credential-free.
