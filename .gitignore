@@ -5,3 +5,6 @@
 bin/
 dist/
 coverage/
+.plan/
+test-results/
+*.log
